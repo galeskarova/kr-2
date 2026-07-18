@@ -54,6 +54,6 @@ OpenSky Network — открытые данные о воздушном движ
 Документация: https://openskynetwork.github.io/opensky-api/rest.html
 
 👤 Автор
-ФИО: galeskarova
+ФИО: galeskarova (Скороходова Анастасия)
 
 Email: konstantinskorohodov84@gmail.com
